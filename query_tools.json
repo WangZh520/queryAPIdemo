@@ -1,0 +1,45 @@
+{
+  "resolve_tool": { "server": "qcc-company", "tool": "get_company_by_query" },
+  "company": {
+    "label": "查企业",
+    "detail_tools": [
+      { "server": "qcc-company", "tool": "get_company_registration_info" },
+      { "server": "qcc-company", "tool": "get_company_profile" },
+      { "server": "qcc-company", "tool": "get_shareholder_info" },
+      { "server": "qcc-company", "tool": "get_actual_controller" },
+      { "server": "qcc-company", "tool": "get_key_personnel" },
+      { "server": "qcc-company", "tool": "get_financial_data" },
+      { "server": "qcc-risk", "tool": "get_company_risk_scan" },
+      { "server": "qcc-risk", "tool": "get_dishonest_info" },
+      { "server": "qcc-ipr", "tool": "get_patent_info" },
+      { "server": "qcc-ipr", "tool": "get_trademark_info" },
+      { "server": "qcc-ipr", "tool": "get_software_copyright_info" },
+      { "server": "qcc-operation", "tool": "get_honor_info" },
+      { "server": "qcc-operation", "tool": "get_financing_records" },
+      { "server": "qcc-operation", "tool": "get_qualifications" }
+    ]
+  },
+  "person": {
+    "label": "查人",
+    "detail_tools": [
+      { "server": "qcc-executive", "tool": "get_executive_related_companies" },
+      { "server": "qcc-executive", "tool": "get_executive_positions" },
+      { "server": "qcc-executive", "tool": "get_executive_legal_rep_roles" },
+      { "server": "qcc-executive", "tool": "get_executive_controlled_companies" },
+      { "server": "qcc-executive", "tool": "get_executive_investments" },
+      { "server": "qcc-executive", "tool": "get_executive_beneficial_owner" },
+      { "server": "qcc-executive", "tool": "get_executive_risk_scan" },
+      { "server": "qcc-executive", "tool": "get_executive_dishonest" },
+      { "server": "qcc-executive", "tool": "get_executive_judgment_debtor" },
+      { "server": "qcc-executive", "tool": "get_executive_high_consumption_ban" },
+      { "server": "qcc-executive", "tool": "get_executive_exit_restriction" },
+      { "server": "qcc-executive", "tool": "get_executive_judicial_docs" },
+      { "server": "qcc-executive", "tool": "get_executive_admin_penalty" },
+      { "server": "qcc-executive", "tool": "get_executive_tax_violation" },
+      { "server": "qcc-executive", "tool": "get_executive_equity_freeze" },
+      { "server": "qcc-executive", "tool": "get_executive_historical_positions" },
+      { "server": "qcc-executive", "tool": "get_executive_historical_related_companies" },
+      { "server": "qcc-executive", "tool": "get_executive_historical_investments" }
+    ]
+  }
+}

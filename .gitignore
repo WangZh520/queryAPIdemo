@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# 虚拟环境
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# 环境变量
+.env
+
+# MCP 配置（含 token）
+mcp_config.json
+
+# 运行产物（可能含个人信息摘录 / 报告 / 日志，不提交）
+data/raw/
+data/final/
+data/briefs/
+data/chunks/
+data/index.json
+data/domain_ledger.json
+logs/
+
+# 运行日志（根目录可能残留 deep_run*.log）
+*.log

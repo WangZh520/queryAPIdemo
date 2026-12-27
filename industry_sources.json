@@ -1,0 +1,3307 @@
+{
+  "医疗健康": {
+    "hint": "卫健委/医保局/疾控/医院/医学期刊与论文",
+    "domains": [
+      {
+        "domain": "nhc.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家卫生健康委员会"
+      },
+      {
+        "domain": "nhsa.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家医疗保障局"
+      },
+      {
+        "domain": "nmpa.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家药品监督管理局"
+      },
+      {
+        "domain": "natcm.gov.cn",
+        "kind": "官方",
+        "authority": 0.93,
+        "weight": 0.95,
+        "desc": "国家中医药管理局"
+      },
+      {
+        "domain": "chinacdc.cn",
+        "kind": "官方",
+        "authority": 0.9,
+        "weight": 0.9,
+        "desc": "中国疾病预防控制中心"
+      },
+      {
+        "domain": "cma.org.cn",
+        "kind": "行业组织",
+        "authority": 0.75,
+        "weight": 0.8,
+        "desc": "中华医学会"
+      },
+      {
+        "domain": "cmaph.org",
+        "kind": "行业组织",
+        "authority": 0.75,
+        "weight": 0.8,
+        "desc": "中华医学会杂志社"
+      },
+      {
+        "domain": "cnki.net",
+        "kind": "学术",
+        "authority": 0.8,
+        "weight": 0.7,
+        "desc": "中国知网（论文库）"
+      },
+      {
+        "domain": "wanfangdata.com.cn",
+        "kind": "学术",
+        "authority": 0.78,
+        "weight": 0.65,
+        "desc": "万方数据（论文库）"
+      }
+    ],
+    "person": [
+      "{name} 专家 门诊 简介 site:nhc.gov.cn",
+      "{name} 主任医师 科室 site:nhsa.gov.cn",
+      "{name} 学术 会议 演讲 site:natcm.gov.cn",
+      "{name} 论文 site:chinacdc.cn",
+      "{name} 学术 成果 site:cma.org.cn",
+      "{name} 专家 简介 site:cmaph.org",
+      "{name} 公开 演讲 site:cnki.net",
+      "{name} 专访 site:wanfangdata.com.cn",
+      "{name} 专家 门诊 简介",
+      "{name} 主任医师 科室",
+      "{name} 学术 会议 演讲",
+      "{name} 论文"
+    ],
+    "company": [
+      "{name} 医院 等级 评审 site:nhc.gov.cn",
+      "{name} 医保 定点 site:nhsa.gov.cn",
+      "{name} 医疗 质量 公告 site:nmpa.gov.cn",
+      "{name} 行业 报告 site:natcm.gov.cn",
+      "{name} 政策 解读 site:chinacdc.cn",
+      "{name} 公告 site:cma.org.cn",
+      "{name} 白皮书 site:cnki.net",
+      "{name} 行业 标准 site:wanfangdata.com.cn",
+      "{name} 医院 等级 评审",
+      "{name} 医保 定点",
+      "{name} 医疗 质量 公告",
+      "{name} 行业 报告"
+    ]
+  },
+  "医药生物": {
+    "hint": "药监局/药审中心/生物医药论文",
+    "domains": [
+      {
+        "domain": "nmpa.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家药品监督管理局"
+      },
+      {
+        "domain": "cde.org.cn",
+        "kind": "官方",
+        "authority": 0.92,
+        "weight": 0.95,
+        "desc": "国家药监局药品审评中心"
+      },
+      {
+        "domain": "pubmed.ncbi.nlm.nih.gov",
+        "kind": "学术",
+        "authority": 0.85,
+        "weight": 0.7,
+        "desc": "PubMed 医学文献库"
+      },
+      {
+        "domain": "ncbi.nlm.nih.gov",
+        "kind": "学术",
+        "authority": 0.84,
+        "weight": 0.68,
+        "desc": "NCBI 生物医学数据库"
+      },
+      {
+        "domain": "cnki.net",
+        "kind": "学术",
+        "authority": 0.8,
+        "weight": 0.7,
+        "desc": "中国知网（论文库）"
+      },
+      {
+        "domain": "wanfangdata.com.cn",
+        "kind": "学术",
+        "authority": 0.78,
+        "weight": 0.65,
+        "desc": "万方数据（论文库）"
+      }
+    ],
+    "person": [
+      "{name} 临床试验 site:cde.org.cn",
+      "{name} 药物 研发 site:pubmed.ncbi.nlm.nih.gov",
+      "{name} 学术 论文 site:ncbi.nlm.nih.gov",
+      "{name} 论文 site:cnki.net",
+      "{name} 学术 成果 site:wanfangdata.com.cn",
+      "{name} 临床试验",
+      "{name} 药物 研发",
+      "{name} 学术 论文",
+      "{name} 论文",
+      "{name} 学术 成果",
+      "{name} 专家 简介",
+      "{name} 公开 演讲"
+    ],
+    "company": [
+      "{name} 药品 注册 批件 site:nmpa.gov.cn",
+      "{name} 临床试验 登记 site:cde.org.cn",
+      "{name} 生物医药 行业 报告 site:pubmed.ncbi.nlm.nih.gov",
+      "{name} 行业 报告 site:cnki.net",
+      "{name} 政策 解读 site:wanfangdata.com.cn",
+      "{name} 药品 注册 批件",
+      "{name} 临床试验 登记",
+      "{name} 生物医药 行业 报告",
+      "{name} 行业 报告",
+      "{name} 政策 解读",
+      "{name} 公告",
+      "{name} 白皮书"
+    ]
+  },
+  "医疗器械": {
+    "hint": "药监局/器审中心/医疗器械论文",
+    "domains": [
+      {
+        "domain": "nmpa.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家药品监督管理局"
+      },
+      {
+        "domain": "samr.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家市场监督管理总局"
+      },
+      {
+        "domain": "cmde.org.cn",
+        "kind": "官方",
+        "authority": 0.92,
+        "weight": 0.95,
+        "desc": "国家药监局医疗器械技术审评中心"
+      },
+      {
+        "domain": "cnki.net",
+        "kind": "学术",
+        "authority": 0.8,
+        "weight": 0.7,
+        "desc": "中国知网（论文库）"
+      },
+      {
+        "domain": "wanfangdata.com.cn",
+        "kind": "学术",
+        "authority": 0.78,
+        "weight": 0.65,
+        "desc": "万方数据（论文库）"
+      }
+    ],
+    "person": [
+      "{name} 医疗器械 研发 site:nmpa.gov.cn",
+      "{name} 临床应用 site:cmde.org.cn",
+      "{name} 专利 发明 site:cnki.net",
+      "{name} 论文 site:wanfangdata.com.cn",
+      "{name} 医疗器械 研发",
+      "{name} 临床应用",
+      "{name} 专利 发明",
+      "{name} 论文",
+      "{name} 学术 成果",
+      "{name} 专家 简介",
+      "{name} 公开 演讲",
+      "{name} 专访"
+    ],
+    "company": [
+      "{name} 医疗器械 注册 site:nmpa.gov.cn",
+      "{name} 产品 召回 site:samr.gov.cn",
+      "{name} 医疗器械 行业 报告 site:cmde.org.cn",
+      "{name} 行业 报告 site:cnki.net",
+      "{name} 政策 解读 site:wanfangdata.com.cn",
+      "{name} 医疗器械 注册",
+      "{name} 产品 召回",
+      "{name} 医疗器械 行业 报告",
+      "{name} 行业 报告",
+      "{name} 政策 解读",
+      "{name} 公告",
+      "{name} 白皮书"
+    ]
+  },
+  "教育": {
+    "hint": "教育部/学位中心/高校/教育论文",
+    "domains": [
+      {
+        "domain": "moe.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "教育部"
+      },
+      {
+        "domain": "samr.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家市场监督管理总局"
+      },
+      {
+        "domain": "cdgdc.edu.cn",
+        "kind": "官方",
+        "authority": 0.9,
+        "weight": 0.9,
+        "desc": "教育部学位与研究生教育发展中心"
+      },
+      {
+        "domain": "cnki.net",
+        "kind": "学术",
+        "authority": 0.8,
+        "weight": 0.7,
+        "desc": "中国知网（论文库）"
+      },
+      {
+        "domain": "wanfangdata.com.cn",
+        "kind": "学术",
+        "authority": 0.78,
+        "weight": 0.65,
+        "desc": "万方数据（论文库）"
+      }
+    ],
+    "person": [
+      "{name} 教授 简介 site:moe.gov.cn",
+      "{name} 教学 成果 site:cdgdc.edu.cn",
+      "{name} 教育 研究 site:cnki.net",
+      "{name} 论文 site:wanfangdata.com.cn",
+      "{name} 教授 简介",
+      "{name} 教学 成果",
+      "{name} 教育 研究",
+      "{name} 论文",
+      "{name} 学术 成果",
+      "{name} 专家 简介",
+      "{name} 公开 演讲",
+      "{name} 专访"
+    ],
+    "company": [
+      "{name} 办学 许可 site:moe.gov.cn",
+      "{name} 教育 政策 动态 site:samr.gov.cn",
+      "{name} 教育 行业 报告 site:cdgdc.edu.cn",
+      "{name} 行业 报告 site:cnki.net",
+      "{name} 政策 解读 site:wanfangdata.com.cn",
+      "{name} 办学 许可",
+      "{name} 教育 政策 动态",
+      "{name} 教育 行业 报告",
+      "{name} 行业 报告",
+      "{name} 政策 解读",
+      "{name} 公告",
+      "{name} 白皮书"
+    ]
+  },
+  "金融": {
+    "hint": "央行/金融监管总局/证监会/交易所/金融论文",
+    "domains": [
+      {
+        "domain": "csrc.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "中国证券监督管理委员会"
+      },
+      {
+        "domain": "nfra.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家金融监督管理总局"
+      },
+      {
+        "domain": "pbc.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "中国人民银行"
+      },
+      {
+        "domain": "bse.cn",
+        "kind": "官方",
+        "authority": 0.92,
+        "weight": 0.95,
+        "desc": "北京证券交易所"
+      },
+      {
+        "domain": "sse.com.cn",
+        "kind": "官方",
+        "authority": 0.92,
+        "weight": 0.95,
+        "desc": "上海证券交易所"
+      },
+      {
+        "domain": "szse.cn",
+        "kind": "官方",
+        "authority": 0.92,
+        "weight": 0.95,
+        "desc": "深圳证券交易所"
+      },
+      {
+        "domain": "china-cba.net",
+        "kind": "行业组织",
+        "authority": 0.78,
+        "weight": 0.8,
+        "desc": "中国银行业协会"
+      },
+      {
+        "domain": "sac.net.cn",
+        "kind": "行业组织",
+        "authority": 0.78,
+        "weight": 0.8,
+        "desc": "中国证券业协会"
+      },
+      {
+        "domain": "cnki.net",
+        "kind": "学术",
+        "authority": 0.8,
+        "weight": 0.7,
+        "desc": "中国知网（论文库）"
+      }
+    ],
+    "person": [
+      "{name} 金融 观点 演讲 site:csrc.gov.cn",
+      "{name} 分析师 履历 site:nfra.gov.cn",
+      "{name} 论文 site:pbc.gov.cn",
+      "{name} 论文 site:bse.cn",
+      "{name} 学术 成果 site:sse.com.cn",
+      "{name} 专家 简介 site:szse.cn",
+      "{name} 公开 演讲 site:sac.net.cn",
+      "{name} 专访 site:cnki.net",
+      "{name} 金融 观点 演讲",
+      "{name} 分析师 履历",
+      "{name} 论文",
+      "{name} 学术 成果"
+    ],
+    "company": [
+      "{name} 监管 处罚 site:csrc.gov.cn",
+      "{name} 上市 公告 site:nfra.gov.cn",
+      "{name} 金融 行业 报告 site:pbc.gov.cn",
+      "{name} 行业 报告 site:bse.cn",
+      "{name} 政策 解读 site:sse.com.cn",
+      "{name} 公告 site:szse.cn",
+      "{name} 白皮书 site:china-cba.net",
+      "{name} 行业 标准 site:cnki.net",
+      "{name} 监管 处罚",
+      "{name} 上市 公告",
+      "{name} 金融 行业 报告",
+      "{name} 行业 报告"
+    ]
+  },
+  "法律司法": {
+    "hint": "法院/检察院/裁判文书/律协/法学论文",
+    "domains": [
+      {
+        "domain": "court.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "最高人民法院"
+      },
+      {
+        "domain": "moj.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "司法部"
+      },
+      {
+        "domain": "samr.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家市场监督管理总局"
+      },
+      {
+        "domain": "spp.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "最高人民检察院"
+      },
+      {
+        "domain": "wenshu.court.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "中国裁判文书网"
+      },
+      {
+        "domain": "chinalaw.gov.cn",
+        "kind": "官方",
+        "authority": 0.9,
+        "weight": 0.9,
+        "desc": "中国政府法制信息网"
+      },
+      {
+        "domain": "acla.org.cn",
+        "kind": "行业组织",
+        "authority": 0.75,
+        "weight": 0.8,
+        "desc": "中华全国律师协会"
+      },
+      {
+        "domain": "cnki.net",
+        "kind": "学术",
+        "authority": 0.8,
+        "weight": 0.7,
+        "desc": "中国知网（论文库）"
+      }
+    ],
+    "person": [
+      "{name} 执业 履历 site:court.gov.cn",
+      "{name} 代理 案件 site:moj.gov.cn",
+      "{name} 法学 论文 site:spp.gov.cn",
+      "{name} 论文 site:wenshu.court.gov.cn",
+      "{name} 学术 成果 site:chinalaw.gov.cn",
+      "{name} 专家 简介 site:acla.org.cn",
+      "{name} 公开 演讲 site:cnki.net",
+      "{name} 执业 履历",
+      "{name} 代理 案件",
+      "{name} 法学 论文",
+      "{name} 论文",
+      "{name} 学术 成果"
+    ],
+    "company": [
+      "{name} 涉诉 案件 site:court.gov.cn",
+      "{name} 裁判 文书 site:moj.gov.cn",
+      "{name} 法律 行业 报告 site:samr.gov.cn",
+      "{name} 行业 报告 site:spp.gov.cn",
+      "{name} 政策 解读 site:wenshu.court.gov.cn",
+      "{name} 公告 site:cnki.net",
+      "{name} 涉诉 案件",
+      "{name} 裁判 文书",
+      "{name} 法律 行业 报告",
+      "{name} 行业 报告",
+      "{name} 政策 解读",
+      "{name} 公告"
+    ]
+  },
+  "财税审计": {
+    "hint": "财政部/税务总局/注协/审计论文",
+    "domains": [
+      {
+        "domain": "chinatax.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家税务总局"
+      },
+      {
+        "domain": "mof.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "财政部"
+      },
+      {
+        "domain": "samr.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家市场监督管理总局"
+      },
+      {
+        "domain": "cicpa.org.cn",
+        "kind": "行业组织",
+        "authority": 0.78,
+        "weight": 0.8,
+        "desc": "中国注册会计师协会"
+      },
+      {
+        "domain": "cnki.net",
+        "kind": "学术",
+        "authority": 0.8,
+        "weight": 0.7,
+        "desc": "中国知网（论文库）"
+      },
+      {
+        "domain": "wanfangdata.com.cn",
+        "kind": "学术",
+        "authority": 0.78,
+        "weight": 0.65,
+        "desc": "万方数据（论文库）"
+      }
+    ],
+    "person": [
+      "{name} 审计 项目 site:chinatax.gov.cn",
+      "{name} 税务 论文 site:mof.gov.cn",
+      "{name} 执业 资质 site:cicpa.org.cn",
+      "{name} 论文 site:cnki.net",
+      "{name} 学术 成果 site:wanfangdata.com.cn",
+      "{name} 审计 项目",
+      "{name} 税务 论文",
+      "{name} 执业 资质",
+      "{name} 论文",
+      "{name} 学术 成果",
+      "{name} 专家 简介",
+      "{name} 公开 演讲"
+    ],
+    "company": [
+      "{name} 审计 报告 site:chinatax.gov.cn",
+      "{name} 税务 处罚 site:mof.gov.cn",
+      "{name} 财税 行业 报告 site:samr.gov.cn",
+      "{name} 行业 报告 site:cicpa.org.cn",
+      "{name} 政策 解读 site:cnki.net",
+      "{name} 审计 报告",
+      "{name} 税务 处罚",
+      "{name} 财税 行业 报告",
+      "{name} 行业 报告",
+      "{name} 政策 解读",
+      "{name} 公告",
+      "{name} 白皮书"
+    ]
+  },
+  "知识产权": {
+    "hint": "专利局/商标局/知识产权论文",
+    "domains": [
+      {
+        "domain": "cnipa.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家知识产权局"
+      },
+      {
+        "domain": "wenshu.court.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "中国裁判文书网"
+      },
+      {
+        "domain": "sbj.cnipa.gov.cn",
+        "kind": "官方",
+        "authority": 0.92,
+        "weight": 0.95,
+        "desc": "国家知识产权局商标局"
+      },
+      {
+        "domain": "cnki.net",
+        "kind": "学术",
+        "authority": 0.8,
+        "weight": 0.7,
+        "desc": "中国知网（论文库）"
+      },
+      {
+        "domain": "wanfangdata.com.cn",
+        "kind": "学术",
+        "authority": 0.78,
+        "weight": 0.65,
+        "desc": "万方数据（论文库）"
+      }
+    ],
+    "person": [
+      "{name} 专利 发明人 site:cnipa.gov.cn",
+      "{name} 商标 代理 site:sbj.cnipa.gov.cn",
+      "{name} 知识产权 论文 site:cnki.net",
+      "{name} 论文 site:wanfangdata.com.cn",
+      "{name} 专利 发明人",
+      "{name} 商标 代理",
+      "{name} 知识产权 论文",
+      "{name} 论文",
+      "{name} 学术 成果",
+      "{name} 专家 简介",
+      "{name} 公开 演讲",
+      "{name} 专访"
+    ],
+    "company": [
+      "{name} 专利 site:cnipa.gov.cn",
+      "{name} 商标 注册 site:wenshu.court.gov.cn",
+      "{name} 知识产权 诉讼 site:sbj.cnipa.gov.cn",
+      "{name} 行业 报告 site:cnki.net",
+      "{name} 专利",
+      "{name} 商标 注册",
+      "{name} 知识产权 诉讼",
+      "{name} 行业 报告",
+      "{name} 政策 解读",
+      "{name} 公告",
+      "{name} 白皮书",
+      "{name} 行业 标准"
+    ]
+  },
+  "科技互联网": {
+    "hint": "工信部/网信办/信通院/专利/计算机论文",
+    "domains": [
+      {
+        "domain": "cac.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家互联网信息办公室"
+      },
+      {
+        "domain": "cnipa.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家知识产权局"
+      },
+      {
+        "domain": "miit.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "工业和信息化部"
+      },
+      {
+        "domain": "samr.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家市场监督管理总局"
+      },
+      {
+        "domain": "caict.ac.cn",
+        "kind": "官方",
+        "authority": 0.9,
+        "weight": 0.9,
+        "desc": "中国信息通信研究院"
+      },
+      {
+        "domain": "ccf.org.cn",
+        "kind": "行业组织",
+        "authority": 0.75,
+        "weight": 0.8,
+        "desc": "中国计算机学会"
+      },
+      {
+        "domain": "cnki.net",
+        "kind": "学术",
+        "authority": 0.8,
+        "weight": 0.7,
+        "desc": "中国知网（论文库）"
+      }
+    ],
+    "person": [
+      "{name} 技术 演讲 site:cac.gov.cn",
+      "{name} 开源 项目 site:cnipa.gov.cn",
+      "{name} 论文 site:miit.gov.cn",
+      "{name} 论文 site:caict.ac.cn",
+      "{name} 学术 成果 site:ccf.org.cn",
+      "{name} 专家 简介 site:cnki.net",
+      "{name} 技术 演讲",
+      "{name} 开源 项目",
+      "{name} 论文",
+      "{name} 学术 成果",
+      "{name} 专家 简介",
+      "{name} 公开 演讲"
+    ],
+    "company": [
+      "{name} 备案 site:cac.gov.cn",
+      "{name} 专利 site:cnipa.gov.cn",
+      "{name} 行业 报告 site:miit.gov.cn",
+      "{name} 行业 报告 site:samr.gov.cn",
+      "{name} 政策 解读 site:caict.ac.cn",
+      "{name} 公告 site:cnki.net",
+      "{name} 备案",
+      "{name} 专利",
+      "{name} 行业 报告",
+      "{name} 政策 解读",
+      "{name} 公告",
+      "{name} 白皮书"
+    ]
+  },
+  "人工智能": {
+    "hint": "信通院/计算机学会/AI 论文与标准",
+    "domains": [
+      {
+        "domain": "cac.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家互联网信息办公室"
+      },
+      {
+        "domain": "cnipa.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家知识产权局"
+      },
+      {
+        "domain": "miit.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "工业和信息化部"
+      },
+      {
+        "domain": "caict.ac.cn",
+        "kind": "官方",
+        "authority": 0.9,
+        "weight": 0.9,
+        "desc": "中国信息通信研究院"
+      },
+      {
+        "domain": "ccf.org.cn",
+        "kind": "行业组织",
+        "authority": 0.75,
+        "weight": 0.8,
+        "desc": "中国计算机学会"
+      },
+      {
+        "domain": "ieee.org",
+        "kind": "学术",
+        "authority": 0.82,
+        "weight": 0.7,
+        "desc": "IEEE 电子电气文献库"
+      },
+      {
+        "domain": "arxiv.org",
+        "kind": "学术",
+        "authority": 0.8,
+        "weight": 0.7,
+        "desc": "arXiv 预印本平台"
+      },
+      {
+        "domain": "cnki.net",
+        "kind": "学术",
+        "authority": 0.8,
+        "weight": 0.7,
+        "desc": "中国知网（论文库）"
+      }
+    ],
+    "person": [
+      "{name} 论文 site:miit.gov.cn",
+      "{name} 技术 演讲 site:caict.ac.cn",
+      "{name} 开源 模型 site:ccf.org.cn",
+      "{name} 论文 site:ieee.org",
+      "{name} 学术 成果 site:arxiv.org",
+      "{name} 专家 简介 site:cnki.net",
+      "{name} 论文",
+      "{name} 技术 演讲",
+      "{name} 开源 模型",
+      "{name} 学术 成果",
+      "{name} 专家 简介",
+      "{name} 公开 演讲"
+    ],
+    "company": [
+      "{name} 算法 备案 site:cac.gov.cn",
+      "{name} 专利 site:cnipa.gov.cn",
+      "{name} 人工智能 行业 报告 site:miit.gov.cn",
+      "{name} 行业 报告 site:caict.ac.cn",
+      "{name} 政策 解读 site:cnki.net",
+      "{name} 算法 备案",
+      "{name} 专利",
+      "{name} 人工智能 行业 报告",
+      "{name} 行业 报告",
+      "{name} 政策 解读",
+      "{name} 公告",
+      "{name} 白皮书"
+    ]
+  },
+  "半导体电子": {
+    "hint": "工信部/专利局/半导体协会/电子论文",
+    "domains": [
+      {
+        "domain": "cnipa.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家知识产权局"
+      },
+      {
+        "domain": "miit.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "工业和信息化部"
+      },
+      {
+        "domain": "samr.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家市场监督管理总局"
+      },
+      {
+        "domain": "csia.net.cn",
+        "kind": "行业组织",
+        "authority": 0.75,
+        "weight": 0.8,
+        "desc": "中国半导体行业协会"
+      },
+      {
+        "domain": "ieee.org",
+        "kind": "学术",
+        "authority": 0.82,
+        "weight": 0.7,
+        "desc": "IEEE 电子电气文献库"
+      },
+      {
+        "domain": "cnki.net",
+        "kind": "学术",
+        "authority": 0.8,
+        "weight": 0.7,
+        "desc": "中国知网（论文库）"
+      }
+    ],
+    "person": [
+      "{name} 芯片 研发 site:cnipa.gov.cn",
+      "{name} 专利 发明人 site:miit.gov.cn",
+      "{name} 技术 论文 site:csia.net.cn",
+      "{name} 论文 site:ieee.org",
+      "{name} 学术 成果 site:cnki.net",
+      "{name} 芯片 研发",
+      "{name} 专利 发明人",
+      "{name} 技术 论文",
+      "{name} 论文",
+      "{name} 学术 成果",
+      "{name} 专家 简介",
+      "{name} 公开 演讲"
+    ],
+    "company": [
+      "{name} 芯片 项目 site:cnipa.gov.cn",
+      "{name} 专利 site:miit.gov.cn",
+      "{name} 半导体 行业 报告 site:samr.gov.cn",
+      "{name} 行业 报告 site:csia.net.cn",
+      "{name} 政策 解读 site:cnki.net",
+      "{name} 芯片 项目",
+      "{name} 专利",
+      "{name} 半导体 行业 报告",
+      "{name} 行业 报告",
+      "{name} 政策 解读",
+      "{name} 公告",
+      "{name} 白皮书"
+    ]
+  },
+  "通信": {
+    "hint": "工信部/信通院/通信标准与论文",
+    "domains": [
+      {
+        "domain": "miit.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "工业和信息化部"
+      },
+      {
+        "domain": "samr.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家市场监督管理总局"
+      },
+      {
+        "domain": "caict.ac.cn",
+        "kind": "官方",
+        "authority": 0.9,
+        "weight": 0.9,
+        "desc": "中国信息通信研究院"
+      },
+      {
+        "domain": "ccf.org.cn",
+        "kind": "行业组织",
+        "authority": 0.75,
+        "weight": 0.8,
+        "desc": "中国计算机学会"
+      },
+      {
+        "domain": "cnki.net",
+        "kind": "学术",
+        "authority": 0.8,
+        "weight": 0.7,
+        "desc": "中国知网（论文库）"
+      }
+    ],
+    "person": [
+      "{name} 通信 论文 site:miit.gov.cn",
+      "{name} 技术 演讲 site:caict.ac.cn",
+      "{name} 标准 参与 site:ccf.org.cn",
+      "{name} 论文 site:cnki.net",
+      "{name} 通信 论文",
+      "{name} 技术 演讲",
+      "{name} 标准 参与",
+      "{name} 论文",
+      "{name} 学术 成果",
+      "{name} 专家 简介",
+      "{name} 公开 演讲",
+      "{name} 专访"
+    ],
+    "company": [
+      "{name} 电信 业务 许可 site:miit.gov.cn",
+      "{name} 通信 行业 报告 site:samr.gov.cn",
+      "{name} 标准 参与 site:caict.ac.cn",
+      "{name} 行业 报告 site:cnki.net",
+      "{name} 电信 业务 许可",
+      "{name} 通信 行业 报告",
+      "{name} 标准 参与",
+      "{name} 行业 报告",
+      "{name} 政策 解读",
+      "{name} 公告",
+      "{name} 白皮书",
+      "{name} 行业 标准"
+    ]
+  },
+  "软件服务": {
+    "hint": "工信部/信通院/计算机学会",
+    "domains": [
+      {
+        "domain": "miit.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "工业和信息化部"
+      },
+      {
+        "domain": "samr.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家市场监督管理总局"
+      },
+      {
+        "domain": "caict.ac.cn",
+        "kind": "官方",
+        "authority": 0.9,
+        "weight": 0.9,
+        "desc": "中国信息通信研究院"
+      },
+      {
+        "domain": "ccf.org.cn",
+        "kind": "行业组织",
+        "authority": 0.75,
+        "weight": 0.8,
+        "desc": "中国计算机学会"
+      },
+      {
+        "domain": "cnki.net",
+        "kind": "学术",
+        "authority": 0.8,
+        "weight": 0.7,
+        "desc": "中国知网（论文库）"
+      }
+    ],
+    "person": [
+      "{name} 技术 演讲 site:miit.gov.cn",
+      "{name} 开源 项目 site:caict.ac.cn",
+      "{name} 论文 site:ccf.org.cn",
+      "{name} 论文 site:cnki.net",
+      "{name} 技术 演讲",
+      "{name} 开源 项目",
+      "{name} 论文",
+      "{name} 学术 成果",
+      "{name} 专家 简介",
+      "{name} 公开 演讲",
+      "{name} 专访",
+      "{name} 从业 履历"
+    ],
+    "company": [
+      "{name} 软件 著作权 site:miit.gov.cn",
+      "{name} 双软 认定 site:samr.gov.cn",
+      "{name} 软件 行业 报告 site:caict.ac.cn",
+      "{name} 行业 报告 site:cnki.net",
+      "{name} 软件 著作权",
+      "{name} 双软 认定",
+      "{name} 软件 行业 报告",
+      "{name} 行业 报告",
+      "{name} 政策 解读",
+      "{name} 公告",
+      "{name} 白皮书",
+      "{name} 行业 标准"
+    ]
+  },
+  "制造业工业": {
+    "hint": "工信部/机械工业联合会/工程论文",
+    "domains": [
+      {
+        "domain": "cnipa.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家知识产权局"
+      },
+      {
+        "domain": "miit.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "工业和信息化部"
+      },
+      {
+        "domain": "samr.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家市场监督管理总局"
+      },
+      {
+        "domain": "cmif.org.cn",
+        "kind": "行业组织",
+        "authority": 0.75,
+        "weight": 0.8,
+        "desc": "中国机械工业联合会"
+      },
+      {
+        "domain": "cnki.net",
+        "kind": "学术",
+        "authority": 0.8,
+        "weight": 0.7,
+        "desc": "中国知网（论文库）"
+      },
+      {
+        "domain": "wanfangdata.com.cn",
+        "kind": "学术",
+        "authority": 0.78,
+        "weight": 0.65,
+        "desc": "万方数据（论文库）"
+      }
+    ],
+    "person": [
+      "{name} 高级工程师 简介 site:cnipa.gov.cn",
+      "{name} 技术 成果 site:miit.gov.cn",
+      "{name} 专利 site:cmif.org.cn",
+      "{name} 论文 site:cnki.net",
+      "{name} 学术 成果 site:wanfangdata.com.cn",
+      "{name} 高级工程师 简介",
+      "{name} 技术 成果",
+      "{name} 专利",
+      "{name} 论文",
+      "{name} 学术 成果",
+      "{name} 专家 简介",
+      "{name} 公开 演讲"
+    ],
+    "company": [
+      "{name} 智能制造 site:cnipa.gov.cn",
+      "{name} 首台套 site:miit.gov.cn",
+      "{name} 工业 行业 报告 site:samr.gov.cn",
+      "{name} 行业 报告 site:cmif.org.cn",
+      "{name} 政策 解读 site:cnki.net",
+      "{name} 智能制造",
+      "{name} 首台套",
+      "{name} 工业 行业 报告",
+      "{name} 行业 报告",
+      "{name} 政策 解读",
+      "{name} 公告",
+      "{name} 白皮书"
+    ]
+  },
+  "汽车": {
+    "hint": "工信部/中汽协/召回公告/汽车论文",
+    "domains": [
+      {
+        "domain": "cnipa.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家知识产权局"
+      },
+      {
+        "domain": "miit.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "工业和信息化部"
+      },
+      {
+        "domain": "samr.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家市场监督管理总局"
+      },
+      {
+        "domain": "caam.org.cn",
+        "kind": "行业组织",
+        "authority": 0.76,
+        "weight": 0.8,
+        "desc": "中国汽车工业协会"
+      },
+      {
+        "domain": "cnki.net",
+        "kind": "学术",
+        "authority": 0.8,
+        "weight": 0.7,
+        "desc": "中国知网（论文库）"
+      }
+    ],
+    "person": [
+      "{name} 汽车 技术 演讲 site:cnipa.gov.cn",
+      "{name} 专利 site:miit.gov.cn",
+      "{name} 论文 site:samr.gov.cn",
+      "{name} 论文 site:caam.org.cn",
+      "{name} 学术 成果 site:cnki.net",
+      "{name} 汽车 技术 演讲",
+      "{name} 专利",
+      "{name} 论文",
+      "{name} 学术 成果",
+      "{name} 专家 简介",
+      "{name} 公开 演讲",
+      "{name} 专访"
+    ],
+    "company": [
+      "{name} 车型 公告 site:cnipa.gov.cn",
+      "{name} 召回 site:miit.gov.cn",
+      "{name} 汽车 行业 报告 site:samr.gov.cn",
+      "{name} 行业 报告 site:caam.org.cn",
+      "{name} 政策 解读 site:cnki.net",
+      "{name} 车型 公告",
+      "{name} 召回",
+      "{name} 汽车 行业 报告",
+      "{name} 行业 报告",
+      "{name} 政策 解读",
+      "{name} 公告",
+      "{name} 白皮书"
+    ]
+  },
+  "新能源汽车": {
+    "hint": "工信部/中汽协/能源局/新能源论文",
+    "domains": [
+      {
+        "domain": "cnipa.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家知识产权局"
+      },
+      {
+        "domain": "miit.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "工业和信息化部"
+      },
+      {
+        "domain": "nea.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家能源局"
+      },
+      {
+        "domain": "samr.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家市场监督管理总局"
+      },
+      {
+        "domain": "caam.org.cn",
+        "kind": "行业组织",
+        "authority": 0.76,
+        "weight": 0.8,
+        "desc": "中国汽车工业协会"
+      },
+      {
+        "domain": "cnki.net",
+        "kind": "学术",
+        "authority": 0.8,
+        "weight": 0.7,
+        "desc": "中国知网（论文库）"
+      }
+    ],
+    "person": [
+      "{name} 电池 技术 site:cnipa.gov.cn",
+      "{name} 专利 site:miit.gov.cn",
+      "{name} 论文 site:nea.gov.cn",
+      "{name} 论文 site:caam.org.cn",
+      "{name} 学术 成果 site:cnki.net",
+      "{name} 电池 技术",
+      "{name} 专利",
+      "{name} 论文",
+      "{name} 学术 成果",
+      "{name} 专家 简介",
+      "{name} 公开 演讲",
+      "{name} 专访"
+    ],
+    "company": [
+      "{name} 新能源 汽车 推广 目录 site:miit.gov.cn",
+      "{name} 动力电池 site:nea.gov.cn",
+      "{name} 新能源 汽车 行业 报告 site:samr.gov.cn",
+      "{name} 行业 报告 site:caam.org.cn",
+      "{name} 政策 解读 site:cnki.net",
+      "{name} 新能源 汽车 推广 目录",
+      "{name} 动力电池",
+      "{name} 新能源 汽车 行业 报告",
+      "{name} 行业 报告",
+      "{name} 政策 解读",
+      "{name} 公告",
+      "{name} 白皮书"
+    ]
+  },
+  "能源环保": {
+    "hint": "能源局/生态环境部/发改委/能源论文",
+    "domains": [
+      {
+        "domain": "cnipa.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家知识产权局"
+      },
+      {
+        "domain": "mee.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "生态环境部"
+      },
+      {
+        "domain": "ndrc.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家发展和改革委员会"
+      },
+      {
+        "domain": "nea.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家能源局"
+      },
+      {
+        "domain": "samr.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家市场监督管理总局"
+      },
+      {
+        "domain": "cec.org.cn",
+        "kind": "行业组织",
+        "authority": 0.75,
+        "weight": 0.8,
+        "desc": "中国电力企业联合会"
+      },
+      {
+        "domain": "cnki.net",
+        "kind": "学术",
+        "authority": 0.8,
+        "weight": 0.7,
+        "desc": "中国知网（论文库）"
+      }
+    ],
+    "person": [
+      "{name} 能源 专家 简介 site:cnipa.gov.cn",
+      "{name} 环保 论文 site:mee.gov.cn",
+      "{name} 政策 解读 site:ndrc.gov.cn",
+      "{name} 论文 site:nea.gov.cn",
+      "{name} 学术 成果 site:cec.org.cn",
+      "{name} 专家 简介 site:cnki.net",
+      "{name} 能源 专家 简介",
+      "{name} 环保 论文",
+      "{name} 政策 解读",
+      "{name} 论文",
+      "{name} 学术 成果",
+      "{name} 专家 简介"
+    ],
+    "company": [
+      "{name} 环评 公示 site:mee.gov.cn",
+      "{name} 能源 政策 site:ndrc.gov.cn",
+      "{name} 能源 行业 报告 site:nea.gov.cn",
+      "{name} 行业 报告 site:samr.gov.cn",
+      "{name} 政策 解读 site:cec.org.cn",
+      "{name} 公告 site:cnki.net",
+      "{name} 环评 公示",
+      "{name} 能源 政策",
+      "{name} 能源 行业 报告",
+      "{name} 行业 报告",
+      "{name} 政策 解读",
+      "{name} 公告"
+    ]
+  },
+  "电力": {
+    "hint": "能源局/中电联/电力论文",
+    "domains": [
+      {
+        "domain": "ndrc.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家发展和改革委员会"
+      },
+      {
+        "domain": "nea.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家能源局"
+      },
+      {
+        "domain": "samr.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家市场监督管理总局"
+      },
+      {
+        "domain": "cec.org.cn",
+        "kind": "行业组织",
+        "authority": 0.75,
+        "weight": 0.8,
+        "desc": "中国电力企业联合会"
+      },
+      {
+        "domain": "cnki.net",
+        "kind": "学术",
+        "authority": 0.8,
+        "weight": 0.7,
+        "desc": "中国知网（论文库）"
+      }
+    ],
+    "person": [
+      "{name} 电力 技术 论文 site:ndrc.gov.cn",
+      "{name} 专家 简介 site:nea.gov.cn",
+      "{name} 标准 参与 site:cec.org.cn",
+      "{name} 论文 site:cnki.net",
+      "{name} 电力 技术 论文",
+      "{name} 专家 简介",
+      "{name} 标准 参与",
+      "{name} 论文",
+      "{name} 学术 成果",
+      "{name} 公开 演讲",
+      "{name} 专访",
+      "{name} 从业 履历"
+    ],
+    "company": [
+      "{name} 电力 业务 许可 site:ndrc.gov.cn",
+      "{name} 电网 项目 site:nea.gov.cn",
+      "{name} 电力 行业 报告 site:samr.gov.cn",
+      "{name} 行业 报告 site:cec.org.cn",
+      "{name} 政策 解读 site:cnki.net",
+      "{name} 电力 业务 许可",
+      "{name} 电网 项目",
+      "{name} 电力 行业 报告",
+      "{name} 行业 报告",
+      "{name} 政策 解读",
+      "{name} 公告",
+      "{name} 白皮书"
+    ]
+  },
+  "石油化工": {
+    "hint": "发改委/应急管理部/石化联合会/化工论文",
+    "domains": [
+      {
+        "domain": "cnipa.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家知识产权局"
+      },
+      {
+        "domain": "mem.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "应急管理部"
+      },
+      {
+        "domain": "ndrc.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家发展和改革委员会"
+      },
+      {
+        "domain": "samr.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家市场监督管理总局"
+      },
+      {
+        "domain": "cpcif.org.cn",
+        "kind": "行业组织",
+        "authority": 0.75,
+        "weight": 0.8,
+        "desc": "中国石油和化学工业联合会"
+      },
+      {
+        "domain": "cnki.net",
+        "kind": "学术",
+        "authority": 0.8,
+        "weight": 0.7,
+        "desc": "中国知网（论文库）"
+      }
+    ],
+    "person": [
+      "{name} 化工 论文 site:cnipa.gov.cn",
+      "{name} 技术 成果 site:mem.gov.cn",
+      "{name} 专家 简介 site:ndrc.gov.cn",
+      "{name} 论文 site:cpcif.org.cn",
+      "{name} 学术 成果 site:cnki.net",
+      "{name} 化工 论文",
+      "{name} 技术 成果",
+      "{name} 专家 简介",
+      "{name} 论文",
+      "{name} 学术 成果",
+      "{name} 公开 演讲",
+      "{name} 专访"
+    ],
+    "company": [
+      "{name} 安全 生产 许可 site:mem.gov.cn",
+      "{name} 环评 公示 site:ndrc.gov.cn",
+      "{name} 石化 行业 报告 site:samr.gov.cn",
+      "{name} 行业 报告 site:cpcif.org.cn",
+      "{name} 政策 解读 site:cnki.net",
+      "{name} 安全 生产 许可",
+      "{name} 环评 公示",
+      "{name} 石化 行业 报告",
+      "{name} 行业 报告",
+      "{name} 政策 解读",
+      "{name} 公告",
+      "{name} 白皮书"
+    ]
+  },
+  "化工新材料": {
+    "hint": "石化联合会/工信部/材料论文",
+    "domains": [
+      {
+        "domain": "cnipa.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家知识产权局"
+      },
+      {
+        "domain": "miit.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "工业和信息化部"
+      },
+      {
+        "domain": "samr.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家市场监督管理总局"
+      },
+      {
+        "domain": "cpcif.org.cn",
+        "kind": "行业组织",
+        "authority": 0.75,
+        "weight": 0.8,
+        "desc": "中国石油和化学工业联合会"
+      },
+      {
+        "domain": "cnki.net",
+        "kind": "学术",
+        "authority": 0.8,
+        "weight": 0.7,
+        "desc": "中国知网（论文库）"
+      },
+      {
+        "domain": "wanfangdata.com.cn",
+        "kind": "学术",
+        "authority": 0.78,
+        "weight": 0.65,
+        "desc": "万方数据（论文库）"
+      }
+    ],
+    "person": [
+      "{name} 材料 论文 site:cnipa.gov.cn",
+      "{name} 专利 发明人 site:miit.gov.cn",
+      "{name} 技术 成果 site:cpcif.org.cn",
+      "{name} 论文 site:cnki.net",
+      "{name} 学术 成果 site:wanfangdata.com.cn",
+      "{name} 材料 论文",
+      "{name} 专利 发明人",
+      "{name} 技术 成果",
+      "{name} 论文",
+      "{name} 学术 成果",
+      "{name} 专家 简介",
+      "{name} 公开 演讲"
+    ],
+    "company": [
+      "{name} 新材料 首批次 site:cnipa.gov.cn",
+      "{name} 专利 site:miit.gov.cn",
+      "{name} 新材料 行业 报告 site:samr.gov.cn",
+      "{name} 行业 报告 site:cpcif.org.cn",
+      "{name} 政策 解读 site:cnki.net",
+      "{name} 新材料 首批次",
+      "{name} 专利",
+      "{name} 新材料 行业 报告",
+      "{name} 行业 报告",
+      "{name} 政策 解读",
+      "{name} 公告",
+      "{name} 白皮书"
+    ]
+  },
+  "钢铁有色": {
+    "hint": "工信部/钢铁工业协会/冶金论文",
+    "domains": [
+      {
+        "domain": "miit.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "工业和信息化部"
+      },
+      {
+        "domain": "samr.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家市场监督管理总局"
+      },
+      {
+        "domain": "chinaisa.org.cn",
+        "kind": "行业组织",
+        "authority": 0.75,
+        "weight": 0.8,
+        "desc": "中国钢铁工业协会"
+      },
+      {
+        "domain": "cnki.net",
+        "kind": "学术",
+        "authority": 0.8,
+        "weight": 0.7,
+        "desc": "中国知网（论文库）"
+      },
+      {
+        "domain": "wanfangdata.com.cn",
+        "kind": "学术",
+        "authority": 0.78,
+        "weight": 0.65,
+        "desc": "万方数据（论文库）"
+      }
+    ],
+    "person": [
+      "{name} 冶金 论文 site:miit.gov.cn",
+      "{name} 技术 成果 site:chinaisa.org.cn",
+      "{name} 高级工程师 简介 site:cnki.net",
+      "{name} 论文 site:wanfangdata.com.cn",
+      "{name} 冶金 论文",
+      "{name} 技术 成果",
+      "{name} 高级工程师 简介",
+      "{name} 论文",
+      "{name} 学术 成果",
+      "{name} 专家 简介",
+      "{name} 公开 演讲",
+      "{name} 专访"
+    ],
+    "company": [
+      "{name} 产能 置换 site:miit.gov.cn",
+      "{name} 环保 绩效 site:samr.gov.cn",
+      "{name} 钢铁 行业 报告 site:chinaisa.org.cn",
+      "{name} 行业 报告 site:cnki.net",
+      "{name} 产能 置换",
+      "{name} 环保 绩效",
+      "{name} 钢铁 行业 报告",
+      "{name} 行业 报告",
+      "{name} 政策 解读",
+      "{name} 公告",
+      "{name} 白皮书",
+      "{name} 行业 标准"
+    ]
+  },
+  "建筑房地产": {
+    "hint": "住建部/自然资源部/建筑论文",
+    "domains": [
+      {
+        "domain": "mnr.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "自然资源部"
+      },
+      {
+        "domain": "mohurd.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "住房和城乡建设部"
+      },
+      {
+        "domain": "ndrc.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家发展和改革委员会"
+      },
+      {
+        "domain": "samr.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家市场监督管理总局"
+      },
+      {
+        "domain": "cnki.net",
+        "kind": "学术",
+        "authority": 0.8,
+        "weight": 0.7,
+        "desc": "中国知网（论文库）"
+      },
+      {
+        "domain": "wanfangdata.com.cn",
+        "kind": "学术",
+        "authority": 0.78,
+        "weight": 0.65,
+        "desc": "万方数据（论文库）"
+      }
+    ],
+    "person": [
+      "{name} 建筑 论文 site:mnr.gov.cn",
+      "{name} 建筑师 简介 site:mohurd.gov.cn",
+      "{name} 项目 成果 site:ndrc.gov.cn",
+      "{name} 论文 site:cnki.net",
+      "{name} 学术 成果 site:wanfangdata.com.cn",
+      "{name} 建筑 论文",
+      "{name} 建筑师 简介",
+      "{name} 项目 成果",
+      "{name} 论文",
+      "{name} 学术 成果",
+      "{name} 专家 简介",
+      "{name} 公开 演讲"
+    ],
+    "company": [
+      "{name} 资质 site:mnr.gov.cn",
+      "{name} 施工 许可 site:mohurd.gov.cn",
+      "{name} 房地产 行业 报告 site:ndrc.gov.cn",
+      "{name} 行业 报告 site:samr.gov.cn",
+      "{name} 政策 解读 site:cnki.net",
+      "{name} 资质",
+      "{name} 施工 许可",
+      "{name} 房地产 行业 报告",
+      "{name} 行业 报告",
+      "{name} 政策 解读",
+      "{name} 公告",
+      "{name} 白皮书"
+    ]
+  },
+  "建材家居": {
+    "hint": "工信部/建材联合会/家居论文",
+    "domains": [
+      {
+        "domain": "cnipa.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家知识产权局"
+      },
+      {
+        "domain": "miit.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "工业和信息化部"
+      },
+      {
+        "domain": "samr.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家市场监督管理总局"
+      },
+      {
+        "domain": "cbmf.org",
+        "kind": "行业组织",
+        "authority": 0.73,
+        "weight": 0.8,
+        "desc": "中国建筑材料联合会"
+      },
+      {
+        "domain": "cnki.net",
+        "kind": "学术",
+        "authority": 0.8,
+        "weight": 0.7,
+        "desc": "中国知网（论文库）"
+      }
+    ],
+    "person": [
+      "{name} 材料 论文 site:cnipa.gov.cn",
+      "{name} 设计 成果 site:miit.gov.cn",
+      "{name} 专家 简介 site:cbmf.org",
+      "{name} 论文 site:cnki.net",
+      "{name} 材料 论文",
+      "{name} 设计 成果",
+      "{name} 专家 简介",
+      "{name} 论文",
+      "{name} 学术 成果",
+      "{name} 公开 演讲",
+      "{name} 专访",
+      "{name} 从业 履历"
+    ],
+    "company": [
+      "{name} 绿色 建材 认证 site:miit.gov.cn",
+      "{name} 产品 标准 site:samr.gov.cn",
+      "{name} 建材 行业 报告 site:cbmf.org",
+      "{name} 行业 报告 site:cnki.net",
+      "{name} 绿色 建材 认证",
+      "{name} 产品 标准",
+      "{name} 建材 行业 报告",
+      "{name} 行业 报告",
+      "{name} 政策 解读",
+      "{name} 公告",
+      "{name} 白皮书",
+      "{name} 行业 标准"
+    ]
+  },
+  "农业食品": {
+    "hint": "农业农村部/市场监管总局/林草局/农业论文",
+    "domains": [
+      {
+        "domain": "moa.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "农业农村部"
+      },
+      {
+        "domain": "samr.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家市场监督管理总局"
+      },
+      {
+        "domain": "forestry.gov.cn",
+        "kind": "官方",
+        "authority": 0.93,
+        "weight": 0.95,
+        "desc": "国家林业和草原局"
+      },
+      {
+        "domain": "caas.cn",
+        "kind": "官方",
+        "authority": 0.9,
+        "weight": 0.9,
+        "desc": "中国农业科学院"
+      },
+      {
+        "domain": "cnki.net",
+        "kind": "学术",
+        "authority": 0.8,
+        "weight": 0.7,
+        "desc": "中国知网（论文库）"
+      },
+      {
+        "domain": "wanfangdata.com.cn",
+        "kind": "学术",
+        "authority": 0.78,
+        "weight": 0.65,
+        "desc": "万方数据（论文库）"
+      }
+    ],
+    "person": [
+      "{name} 农业 专家 简介 site:moa.gov.cn",
+      "{name} 论文 site:samr.gov.cn",
+      "{name} 技术 成果 site:forestry.gov.cn",
+      "{name} 论文 site:caas.cn",
+      "{name} 学术 成果 site:cnki.net",
+      "{name} 专家 简介 site:wanfangdata.com.cn",
+      "{name} 农业 专家 简介",
+      "{name} 论文",
+      "{name} 技术 成果",
+      "{name} 学术 成果",
+      "{name} 专家 简介",
+      "{name} 公开 演讲"
+    ],
+    "company": [
+      "{name} 食品 生产 许可 site:moa.gov.cn",
+      "{name} 农业 政策 site:samr.gov.cn",
+      "{name} 农业 行业 报告 site:forestry.gov.cn",
+      "{name} 行业 报告 site:caas.cn",
+      "{name} 政策 解读 site:cnki.net",
+      "{name} 食品 生产 许可",
+      "{name} 农业 政策",
+      "{name} 农业 行业 报告",
+      "{name} 行业 报告",
+      "{name} 政策 解读",
+      "{name} 公告",
+      "{name} 白皮书"
+    ]
+  },
+  "种业养殖": {
+    "hint": "农业农村部/农科院/种业与养殖论文",
+    "domains": [
+      {
+        "domain": "moa.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "农业农村部"
+      },
+      {
+        "domain": "caas.cn",
+        "kind": "官方",
+        "authority": 0.9,
+        "weight": 0.9,
+        "desc": "中国农业科学院"
+      },
+      {
+        "domain": "cnki.net",
+        "kind": "学术",
+        "authority": 0.8,
+        "weight": 0.7,
+        "desc": "中国知网（论文库）"
+      },
+      {
+        "domain": "wanfangdata.com.cn",
+        "kind": "学术",
+        "authority": 0.78,
+        "weight": 0.65,
+        "desc": "万方数据（论文库）"
+      }
+    ],
+    "person": [
+      "{name} 育种 论文 site:moa.gov.cn",
+      "{name} 养殖 技术 site:caas.cn",
+      "{name} 专家 简介 site:cnki.net",
+      "{name} 论文 site:wanfangdata.com.cn",
+      "{name} 育种 论文",
+      "{name} 养殖 技术",
+      "{name} 专家 简介",
+      "{name} 论文",
+      "{name} 学术 成果",
+      "{name} 公开 演讲",
+      "{name} 专访",
+      "{name} 从业 履历"
+    ],
+    "company": [
+      "{name} 种子 生产 许可 site:moa.gov.cn",
+      "{name} 品种 审定 site:caas.cn",
+      "{name} 种业 行业 报告 site:cnki.net",
+      "{name} 行业 报告 site:wanfangdata.com.cn",
+      "{name} 种子 生产 许可",
+      "{name} 品种 审定",
+      "{name} 种业 行业 报告",
+      "{name} 行业 报告",
+      "{name} 政策 解读",
+      "{name} 公告",
+      "{name} 白皮书",
+      "{name} 行业 标准"
+    ]
+  },
+  "食品饮料": {
+    "hint": "市场监管总局/农业农村部/食品论文",
+    "domains": [
+      {
+        "domain": "cnipa.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家知识产权局"
+      },
+      {
+        "domain": "moa.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "农业农村部"
+      },
+      {
+        "domain": "samr.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家市场监督管理总局"
+      },
+      {
+        "domain": "cnki.net",
+        "kind": "学术",
+        "authority": 0.8,
+        "weight": 0.7,
+        "desc": "中国知网（论文库）"
+      },
+      {
+        "domain": "wanfangdata.com.cn",
+        "kind": "学术",
+        "authority": 0.78,
+        "weight": 0.65,
+        "desc": "万方数据（论文库）"
+      }
+    ],
+    "person": [
+      "{name} 食品 研发 site:moa.gov.cn",
+      "{name} 论文 site:samr.gov.cn",
+      "{name} 专家 简介 site:cnki.net",
+      "{name} 论文 site:wanfangdata.com.cn",
+      "{name} 食品 研发",
+      "{name} 论文",
+      "{name} 专家 简介",
+      "{name} 学术 成果",
+      "{name} 公开 演讲",
+      "{name} 专访",
+      "{name} 从业 履历",
+      "{name} 执业 资质"
+    ],
+    "company": [
+      "{name} 食品 生产 许可 site:cnipa.gov.cn",
+      "{name} 抽检 公告 site:moa.gov.cn",
+      "{name} 食品 行业 报告 site:samr.gov.cn",
+      "{name} 行业 报告 site:cnki.net",
+      "{name} 食品 生产 许可",
+      "{name} 抽检 公告",
+      "{name} 食品 行业 报告",
+      "{name} 行业 报告",
+      "{name} 政策 解读",
+      "{name} 公告",
+      "{name} 白皮书",
+      "{name} 行业 标准"
+    ]
+  },
+  "交通物流": {
+    "hint": "交通部/民航局/铁路局/物流联合会",
+    "domains": [
+      {
+        "domain": "caac.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "中国民用航空局"
+      },
+      {
+        "domain": "mot.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "交通运输部"
+      },
+      {
+        "domain": "samr.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家市场监督管理总局"
+      },
+      {
+        "domain": "msa.gov.cn",
+        "kind": "官方",
+        "authority": 0.93,
+        "weight": 0.95,
+        "desc": "中华人民共和国海事局"
+      },
+      {
+        "domain": "nra.gov.cn",
+        "kind": "官方",
+        "authority": 0.93,
+        "weight": 0.95,
+        "desc": "国家铁路局"
+      },
+      {
+        "domain": "chinawuliu.com.cn",
+        "kind": "行业组织",
+        "authority": 0.75,
+        "weight": 0.8,
+        "desc": "中国物流与采购联合会"
+      },
+      {
+        "domain": "cnki.net",
+        "kind": "学术",
+        "authority": 0.8,
+        "weight": 0.7,
+        "desc": "中国知网（论文库）"
+      }
+    ],
+    "person": [
+      "{name} 物流 论文 site:caac.gov.cn",
+      "{name} 专家 简介 site:mot.gov.cn",
+      "{name} 项目 成果 site:msa.gov.cn",
+      "{name} 论文 site:nra.gov.cn",
+      "{name} 学术 成果 site:chinawuliu.com.cn",
+      "{name} 专家 简介 site:cnki.net",
+      "{name} 物流 论文",
+      "{name} 专家 简介",
+      "{name} 项目 成果",
+      "{name} 论文",
+      "{name} 学术 成果",
+      "{name} 公开 演讲"
+    ],
+    "company": [
+      "{name} 运输 许可 site:caac.gov.cn",
+      "{name} 物流 行业 报告 site:mot.gov.cn",
+      "{name} 政策 解读 site:samr.gov.cn",
+      "{name} 行业 报告 site:nra.gov.cn",
+      "{name} 政策 解读 site:chinawuliu.com.cn",
+      "{name} 公告 site:cnki.net",
+      "{name} 运输 许可",
+      "{name} 物流 行业 报告",
+      "{name} 政策 解读",
+      "{name} 行业 报告",
+      "{name} 公告",
+      "{name} 白皮书"
+    ]
+  },
+  "航运港口": {
+    "hint": "交通部/海事局/港口协会/航运论文",
+    "domains": [
+      {
+        "domain": "mot.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "交通运输部"
+      },
+      {
+        "domain": "samr.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家市场监督管理总局"
+      },
+      {
+        "domain": "msa.gov.cn",
+        "kind": "官方",
+        "authority": 0.93,
+        "weight": 0.95,
+        "desc": "中华人民共和国海事局"
+      },
+      {
+        "domain": "port.org.cn",
+        "kind": "行业组织",
+        "authority": 0.73,
+        "weight": 0.8,
+        "desc": "中国港口协会"
+      },
+      {
+        "domain": "cnki.net",
+        "kind": "学术",
+        "authority": 0.8,
+        "weight": 0.7,
+        "desc": "中国知网（论文库）"
+      },
+      {
+        "domain": "wanfangdata.com.cn",
+        "kind": "学术",
+        "authority": 0.78,
+        "weight": 0.65,
+        "desc": "万方数据（论文库）"
+      }
+    ],
+    "person": [
+      "{name} 航运 论文 site:mot.gov.cn",
+      "{name} 专家 简介 site:msa.gov.cn",
+      "{name} 项目 成果 site:port.org.cn",
+      "{name} 论文 site:cnki.net",
+      "{name} 学术 成果 site:wanfangdata.com.cn",
+      "{name} 航运 论文",
+      "{name} 专家 简介",
+      "{name} 项目 成果",
+      "{name} 论文",
+      "{name} 学术 成果",
+      "{name} 公开 演讲",
+      "{name} 专访"
+    ],
+    "company": [
+      "{name} 港口 经营 许可 site:mot.gov.cn",
+      "{name} 航运 公告 site:samr.gov.cn",
+      "{name} 港口 行业 报告 site:msa.gov.cn",
+      "{name} 行业 报告 site:port.org.cn",
+      "{name} 政策 解读 site:cnki.net",
+      "{name} 港口 经营 许可",
+      "{name} 航运 公告",
+      "{name} 港口 行业 报告",
+      "{name} 行业 报告",
+      "{name} 政策 解读",
+      "{name} 公告",
+      "{name} 白皮书"
+    ]
+  },
+  "文化传媒": {
+    "hint": "广电总局/文旅部/网信办/传媒论文",
+    "domains": [
+      {
+        "domain": "cac.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家互联网信息办公室"
+      },
+      {
+        "domain": "mct.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "文化和旅游部"
+      },
+      {
+        "domain": "nrta.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家广播电视总局"
+      },
+      {
+        "domain": "samr.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家市场监督管理总局"
+      },
+      {
+        "domain": "cnki.net",
+        "kind": "学术",
+        "authority": 0.8,
+        "weight": 0.7,
+        "desc": "中国知网（论文库）"
+      },
+      {
+        "domain": "wanfangdata.com.cn",
+        "kind": "学术",
+        "authority": 0.78,
+        "weight": 0.65,
+        "desc": "万方数据（论文库）"
+      }
+    ],
+    "person": [
+      "{name} 传媒 论文 site:cac.gov.cn",
+      "{name} 作品 访谈 site:mct.gov.cn",
+      "{name} 从业 履历 site:nrta.gov.cn",
+      "{name} 论文 site:cnki.net",
+      "{name} 学术 成果 site:wanfangdata.com.cn",
+      "{name} 传媒 论文",
+      "{name} 作品 访谈",
+      "{name} 从业 履历",
+      "{name} 论文",
+      "{name} 学术 成果",
+      "{name} 专家 简介",
+      "{name} 公开 演讲"
+    ],
+    "company": [
+      "{name} 许可 site:cac.gov.cn",
+      "{name} 传媒 行业 报告 site:mct.gov.cn",
+      "{name} 版权 公告 site:nrta.gov.cn",
+      "{name} 行业 报告 site:samr.gov.cn",
+      "{name} 政策 解读 site:cnki.net",
+      "{name} 许可",
+      "{name} 传媒 行业 报告",
+      "{name} 版权 公告",
+      "{name} 行业 报告",
+      "{name} 政策 解读",
+      "{name} 公告",
+      "{name} 白皮书"
+    ]
+  },
+  "影视娱乐": {
+    "hint": "广电总局/文旅部/影视论文",
+    "domains": [
+      {
+        "domain": "mct.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "文化和旅游部"
+      },
+      {
+        "domain": "nrta.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家广播电视总局"
+      },
+      {
+        "domain": "samr.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家市场监督管理总局"
+      },
+      {
+        "domain": "cnki.net",
+        "kind": "学术",
+        "authority": 0.8,
+        "weight": 0.7,
+        "desc": "中国知网（论文库）"
+      },
+      {
+        "domain": "wanfangdata.com.cn",
+        "kind": "学术",
+        "authority": 0.78,
+        "weight": 0.65,
+        "desc": "万方数据（论文库）"
+      }
+    ],
+    "person": [
+      "{name} 影视 作品 site:mct.gov.cn",
+      "{name} 导演 简介 site:nrta.gov.cn",
+      "{name} 访谈 site:cnki.net",
+      "{name} 论文 site:wanfangdata.com.cn",
+      "{name} 影视 作品",
+      "{name} 导演 简介",
+      "{name} 访谈",
+      "{name} 论文",
+      "{name} 学术 成果",
+      "{name} 专家 简介",
+      "{name} 公开 演讲",
+      "{name} 专访"
+    ],
+    "company": [
+      "{name} 影视 备案 site:mct.gov.cn",
+      "{name} 发行 许可 site:nrta.gov.cn",
+      "{name} 影视 行业 报告 site:samr.gov.cn",
+      "{name} 行业 报告 site:cnki.net",
+      "{name} 影视 备案",
+      "{name} 发行 许可",
+      "{name} 影视 行业 报告",
+      "{name} 行业 报告",
+      "{name} 政策 解读",
+      "{name} 公告",
+      "{name} 白皮书",
+      "{name} 行业 标准"
+    ]
+  },
+  "游戏电竞": {
+    "hint": "广电总局/网信办/游戏工委/游戏论文",
+    "domains": [
+      {
+        "domain": "cac.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家互联网信息办公室"
+      },
+      {
+        "domain": "nrta.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家广播电视总局"
+      },
+      {
+        "domain": "samr.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家市场监督管理总局"
+      },
+      {
+        "domain": "cgigc.org.cn",
+        "kind": "行业组织",
+        "authority": 0.72,
+        "weight": 0.8,
+        "desc": "中国音数协游戏工委"
+      },
+      {
+        "domain": "cnki.net",
+        "kind": "学术",
+        "authority": 0.8,
+        "weight": 0.7,
+        "desc": "中国知网（论文库）"
+      }
+    ],
+    "person": [
+      "{name} 游戏 作品 site:cac.gov.cn",
+      "{name} 技术 演讲 site:nrta.gov.cn",
+      "{name} 从业 履历 site:cgigc.org.cn",
+      "{name} 论文 site:cnki.net",
+      "{name} 游戏 作品",
+      "{name} 技术 演讲",
+      "{name} 从业 履历",
+      "{name} 论文",
+      "{name} 学术 成果",
+      "{name} 专家 简介",
+      "{name} 公开 演讲",
+      "{name} 专访"
+    ],
+    "company": [
+      "{name} 游戏 版号 site:cac.gov.cn",
+      "{name} 游戏 行业 报告 site:nrta.gov.cn",
+      "{name} 防沉迷 site:samr.gov.cn",
+      "{name} 行业 报告 site:cgigc.org.cn",
+      "{name} 政策 解读 site:cnki.net",
+      "{name} 游戏 版号",
+      "{name} 游戏 行业 报告",
+      "{name} 防沉迷",
+      "{name} 行业 报告",
+      "{name} 政策 解读",
+      "{name} 公告",
+      "{name} 白皮书"
+    ]
+  },
+  "体育": {
+    "hint": "体育总局/体育论文",
+    "domains": [
+      {
+        "domain": "cnipa.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家知识产权局"
+      },
+      {
+        "domain": "samr.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家市场监督管理总局"
+      },
+      {
+        "domain": "sport.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家体育总局"
+      },
+      {
+        "domain": "cnki.net",
+        "kind": "学术",
+        "authority": 0.8,
+        "weight": 0.7,
+        "desc": "中国知网（论文库）"
+      },
+      {
+        "domain": "wanfangdata.com.cn",
+        "kind": "学术",
+        "authority": 0.78,
+        "weight": 0.65,
+        "desc": "万方数据（论文库）"
+      }
+    ],
+    "person": [
+      "{name} 运动员 简介 site:samr.gov.cn",
+      "{name} 赛事 成绩 site:sport.gov.cn",
+      "{name} 教练 履历 site:cnki.net",
+      "{name} 论文 site:wanfangdata.com.cn",
+      "{name} 运动员 简介",
+      "{name} 赛事 成绩",
+      "{name} 教练 履历",
+      "{name} 论文",
+      "{name} 学术 成果",
+      "{name} 专家 简介",
+      "{name} 公开 演讲",
+      "{name} 专访"
+    ],
+    "company": [
+      "{name} 赛事 许可 site:cnipa.gov.cn",
+      "{name} 体育 产业 报告 site:samr.gov.cn",
+      "{name} 俱乐部 公告 site:sport.gov.cn",
+      "{name} 行业 报告 site:cnki.net",
+      "{name} 赛事 许可",
+      "{name} 体育 产业 报告",
+      "{name} 俱乐部 公告",
+      "{name} 行业 报告",
+      "{name} 政策 解读",
+      "{name} 公告",
+      "{name} 白皮书",
+      "{name} 行业 标准"
+    ]
+  },
+  "旅游酒店": {
+    "hint": "文旅部/旅游协会/旅游论文",
+    "domains": [
+      {
+        "domain": "cnipa.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家知识产权局"
+      },
+      {
+        "domain": "mct.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "文化和旅游部"
+      },
+      {
+        "domain": "samr.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家市场监督管理总局"
+      },
+      {
+        "domain": "ctaweb.org",
+        "kind": "行业组织",
+        "authority": 0.72,
+        "weight": 0.8,
+        "desc": "中国旅游协会"
+      },
+      {
+        "domain": "cnki.net",
+        "kind": "学术",
+        "authority": 0.8,
+        "weight": 0.7,
+        "desc": "中国知网（论文库）"
+      },
+      {
+        "domain": "wanfangdata.com.cn",
+        "kind": "学术",
+        "authority": 0.78,
+        "weight": 0.65,
+        "desc": "万方数据（论文库）"
+      }
+    ],
+    "person": [
+      "{name} 旅游 研究 site:mct.gov.cn",
+      "{name} 专家 简介 site:samr.gov.cn",
+      "{name} 从业 履历 site:ctaweb.org",
+      "{name} 论文 site:cnki.net",
+      "{name} 学术 成果 site:wanfangdata.com.cn",
+      "{name} 旅游 研究",
+      "{name} 专家 简介",
+      "{name} 从业 履历",
+      "{name} 论文",
+      "{name} 学术 成果",
+      "{name} 公开 演讲",
+      "{name} 专访"
+    ],
+    "company": [
+      "{name} 旅行社 许可 site:cnipa.gov.cn",
+      "{name} 酒店 星级 site:mct.gov.cn",
+      "{name} 旅游 行业 报告 site:samr.gov.cn",
+      "{name} 行业 报告 site:ctaweb.org",
+      "{name} 政策 解读 site:cnki.net",
+      "{name} 旅行社 许可",
+      "{name} 酒店 星级",
+      "{name} 旅游 行业 报告",
+      "{name} 行业 报告",
+      "{name} 政策 解读",
+      "{name} 公告",
+      "{name} 白皮书"
+    ]
+  },
+  "零售电商": {
+    "hint": "商务部/市场监管总局/连锁经营协会",
+    "domains": [
+      {
+        "domain": "cnipa.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家知识产权局"
+      },
+      {
+        "domain": "mofcom.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "商务部"
+      },
+      {
+        "domain": "samr.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家市场监督管理总局"
+      },
+      {
+        "domain": "ccil.org.cn",
+        "kind": "行业组织",
+        "authority": 0.74,
+        "weight": 0.8,
+        "desc": "中国连锁经营协会"
+      },
+      {
+        "domain": "cnki.net",
+        "kind": "学术",
+        "authority": 0.8,
+        "weight": 0.7,
+        "desc": "中国知网（论文库）"
+      },
+      {
+        "domain": "wanfangdata.com.cn",
+        "kind": "学术",
+        "authority": 0.78,
+        "weight": 0.65,
+        "desc": "万方数据（论文库）"
+      }
+    ],
+    "person": [
+      "{name} 零售 研究 site:mofcom.gov.cn",
+      "{name} 专家 简介 site:samr.gov.cn",
+      "{name} 从业 履历 site:ccil.org.cn",
+      "{name} 论文 site:cnki.net",
+      "{name} 学术 成果 site:wanfangdata.com.cn",
+      "{name} 零售 研究",
+      "{name} 专家 简介",
+      "{name} 从业 履历",
+      "{name} 论文",
+      "{name} 学术 成果",
+      "{name} 公开 演讲",
+      "{name} 专访"
+    ],
+    "company": [
+      "{name} 电商 经营 许可 site:cnipa.gov.cn",
+      "{name} 抽检 公告 site:mofcom.gov.cn",
+      "{name} 零售 行业 报告 site:samr.gov.cn",
+      "{name} 行业 报告 site:ccil.org.cn",
+      "{name} 政策 解读 site:cnki.net",
+      "{name} 电商 经营 许可",
+      "{name} 抽检 公告",
+      "{name} 零售 行业 报告",
+      "{name} 行业 报告",
+      "{name} 政策 解读",
+      "{name} 公告",
+      "{name} 白皮书"
+    ]
+  },
+  "餐饮": {
+    "hint": "商务部/市场监管总局/餐饮论文",
+    "domains": [
+      {
+        "domain": "cnipa.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家知识产权局"
+      },
+      {
+        "domain": "mofcom.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "商务部"
+      },
+      {
+        "domain": "samr.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家市场监督管理总局"
+      },
+      {
+        "domain": "cnki.net",
+        "kind": "学术",
+        "authority": 0.8,
+        "weight": 0.7,
+        "desc": "中国知网（论文库）"
+      },
+      {
+        "domain": "wanfangdata.com.cn",
+        "kind": "学术",
+        "authority": 0.78,
+        "weight": 0.65,
+        "desc": "万方数据（论文库）"
+      }
+    ],
+    "person": [
+      "{name} 餐饮 研究 site:mofcom.gov.cn",
+      "{name} 专家 简介 site:samr.gov.cn",
+      "{name} 从业 履历 site:cnki.net",
+      "{name} 论文 site:wanfangdata.com.cn",
+      "{name} 餐饮 研究",
+      "{name} 专家 简介",
+      "{name} 从业 履历",
+      "{name} 论文",
+      "{name} 学术 成果",
+      "{name} 公开 演讲",
+      "{name} 专访",
+      "{name} 执业 资质"
+    ],
+    "company": [
+      "{name} 食品 经营 许可 site:cnipa.gov.cn",
+      "{name} 食品安全 抽检 site:mofcom.gov.cn",
+      "{name} 餐饮 行业 报告 site:samr.gov.cn",
+      "{name} 行业 报告 site:cnki.net",
+      "{name} 食品 经营 许可",
+      "{name} 食品安全 抽检",
+      "{name} 餐饮 行业 报告",
+      "{name} 行业 报告",
+      "{name} 政策 解读",
+      "{name} 公告",
+      "{name} 白皮书",
+      "{name} 行业 标准"
+    ]
+  },
+  "广告营销": {
+    "hint": "市场监管总局/广告协会/营销论文",
+    "domains": [
+      {
+        "domain": "cnipa.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家知识产权局"
+      },
+      {
+        "domain": "samr.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家市场监督管理总局"
+      },
+      {
+        "domain": "chinaad.org",
+        "kind": "行业组织",
+        "authority": 0.72,
+        "weight": 0.8,
+        "desc": "中国广告协会"
+      },
+      {
+        "domain": "cnki.net",
+        "kind": "学术",
+        "authority": 0.8,
+        "weight": 0.7,
+        "desc": "中国知网（论文库）"
+      },
+      {
+        "domain": "wanfangdata.com.cn",
+        "kind": "学术",
+        "authority": 0.78,
+        "weight": 0.65,
+        "desc": "万方数据（论文库）"
+      }
+    ],
+    "person": [
+      "{name} 广告 研究 site:samr.gov.cn",
+      "{name} 作品 案例 site:chinaad.org",
+      "{name} 从业 履历 site:cnki.net",
+      "{name} 论文 site:wanfangdata.com.cn",
+      "{name} 广告 研究",
+      "{name} 作品 案例",
+      "{name} 从业 履历",
+      "{name} 论文",
+      "{name} 学术 成果",
+      "{name} 专家 简介",
+      "{name} 公开 演讲",
+      "{name} 专访"
+    ],
+    "company": [
+      "{name} 广告 审查 site:cnipa.gov.cn",
+      "{name} 广告 处罚 site:samr.gov.cn",
+      "{name} 广告 行业 报告 site:chinaad.org",
+      "{name} 行业 报告 site:cnki.net",
+      "{name} 广告 审查",
+      "{name} 广告 处罚",
+      "{name} 广告 行业 报告",
+      "{name} 行业 报告",
+      "{name} 政策 解读",
+      "{name} 公告",
+      "{name} 白皮书",
+      "{name} 行业 标准"
+    ]
+  },
+  "人力资源": {
+    "hint": "人社部/人力资源论文",
+    "domains": [
+      {
+        "domain": "cnipa.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家知识产权局"
+      },
+      {
+        "domain": "mohrss.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "人力资源和社会保障部"
+      },
+      {
+        "domain": "samr.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家市场监督管理总局"
+      },
+      {
+        "domain": "cnki.net",
+        "kind": "学术",
+        "authority": 0.8,
+        "weight": 0.7,
+        "desc": "中国知网（论文库）"
+      },
+      {
+        "domain": "wanfangdata.com.cn",
+        "kind": "学术",
+        "authority": 0.78,
+        "weight": 0.65,
+        "desc": "万方数据（论文库）"
+      }
+    ],
+    "person": [
+      "{name} 人力资源 研究 site:mohrss.gov.cn",
+      "{name} 专家 简介 site:samr.gov.cn",
+      "{name} 从业 履历 site:cnki.net",
+      "{name} 论文 site:wanfangdata.com.cn",
+      "{name} 人力资源 研究",
+      "{name} 专家 简介",
+      "{name} 从业 履历",
+      "{name} 论文",
+      "{name} 学术 成果",
+      "{name} 公开 演讲",
+      "{name} 专访",
+      "{name} 执业 资质"
+    ],
+    "company": [
+      "{name} 劳务派遣 许可 site:cnipa.gov.cn",
+      "{name} 人力资源 服务 许可 site:mohrss.gov.cn",
+      "{name} 人力资源 行业 报告 site:samr.gov.cn",
+      "{name} 行业 报告 site:cnki.net",
+      "{name} 劳务派遣 许可",
+      "{name} 人力资源 服务 许可",
+      "{name} 人力资源 行业 报告",
+      "{name} 行业 报告",
+      "{name} 政策 解读",
+      "{name} 公告",
+      "{name} 白皮书",
+      "{name} 行业 标准"
+    ]
+  },
+  "政府公共": {
+    "hint": "政府网/政策文件/政务公开",
+    "domains": [
+      {
+        "domain": "creditchina.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "信用中国"
+      },
+      {
+        "domain": "gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "中国政府网"
+      },
+      {
+        "domain": "ccgp.gov.cn",
+        "kind": "官方",
+        "authority": 0.92,
+        "weight": 0.95,
+        "desc": "中国政府采购网"
+      },
+      {
+        "domain": "cnki.net",
+        "kind": "学术",
+        "authority": 0.8,
+        "weight": 0.7,
+        "desc": "中国知网（论文库）"
+      },
+      {
+        "domain": "wanfangdata.com.cn",
+        "kind": "学术",
+        "authority": 0.78,
+        "weight": 0.65,
+        "desc": "万方数据（论文库）"
+      }
+    ],
+    "person": [
+      "{name} 讲话 政策 解读 site:gov.cn",
+      "{name} 政务 公开 site:ccgp.gov.cn",
+      "{name} 履历 site:cnki.net",
+      "{name} 论文 site:wanfangdata.com.cn",
+      "{name} 讲话 政策 解读",
+      "{name} 政务 公开",
+      "{name} 履历",
+      "{name} 论文",
+      "{name} 学术 成果",
+      "{name} 专家 简介",
+      "{name} 公开 演讲",
+      "{name} 专访"
+    ],
+    "company": [
+      "{name} 政府采购 中标 site:creditchina.gov.cn",
+      "{name} 政策 文件 site:gov.cn",
+      "{name} 政务 公开 site:ccgp.gov.cn",
+      "{name} 行业 报告 site:cnki.net",
+      "{name} 政府采购 中标",
+      "{name} 政策 文件",
+      "{name} 政务 公开",
+      "{name} 行业 报告",
+      "{name} 政策 解读",
+      "{name} 公告",
+      "{name} 白皮书",
+      "{name} 行业 标准"
+    ]
+  },
+  "社会组织公益": {
+    "hint": "民政部/社会组织平台/公益论文",
+    "domains": [
+      {
+        "domain": "creditchina.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "信用中国"
+      },
+      {
+        "domain": "mca.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "民政部"
+      },
+      {
+        "domain": "chinanpo.mca.gov.cn",
+        "kind": "官方",
+        "authority": 0.9,
+        "weight": 0.9,
+        "desc": "中国社会组织政务服务平台"
+      },
+      {
+        "domain": "cnki.net",
+        "kind": "学术",
+        "authority": 0.8,
+        "weight": 0.7,
+        "desc": "中国知网（论文库）"
+      },
+      {
+        "domain": "wanfangdata.com.cn",
+        "kind": "学术",
+        "authority": 0.78,
+        "weight": 0.65,
+        "desc": "万方数据（论文库）"
+      }
+    ],
+    "person": [
+      "{name} 公益 项目 site:mca.gov.cn",
+      "{name} 论文 site:chinanpo.mca.gov.cn",
+      "{name} 从业 履历 site:cnki.net",
+      "{name} 论文 site:wanfangdata.com.cn",
+      "{name} 公益 项目",
+      "{name} 论文",
+      "{name} 从业 履历",
+      "{name} 学术 成果",
+      "{name} 专家 简介",
+      "{name} 公开 演讲",
+      "{name} 专访",
+      "{name} 执业 资质"
+    ],
+    "company": [
+      "{name} 社会组织 登记 site:creditchina.gov.cn",
+      "{name} 慈善 组织 认定 site:mca.gov.cn",
+      "{name} 公益 项目 公示 site:chinanpo.mca.gov.cn",
+      "{name} 行业 报告 site:cnki.net",
+      "{name} 社会组织 登记",
+      "{name} 慈善 组织 认定",
+      "{name} 公益 项目 公示",
+      "{name} 行业 报告",
+      "{name} 政策 解读",
+      "{name} 公告",
+      "{name} 白皮书",
+      "{name} 行业 标准"
+    ]
+  },
+  "水利气象": {
+    "hint": "水利部/气象局/水利气象论文",
+    "domains": [
+      {
+        "domain": "cma.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "中国气象局"
+      },
+      {
+        "domain": "mwr.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "水利部"
+      },
+      {
+        "domain": "samr.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家市场监督管理总局"
+      },
+      {
+        "domain": "cnki.net",
+        "kind": "学术",
+        "authority": 0.8,
+        "weight": 0.7,
+        "desc": "中国知网（论文库）"
+      },
+      {
+        "domain": "wanfangdata.com.cn",
+        "kind": "学术",
+        "authority": 0.78,
+        "weight": 0.65,
+        "desc": "万方数据（论文库）"
+      }
+    ],
+    "person": [
+      "{name} 水利 论文 site:cma.gov.cn",
+      "{name} 气象 研究 site:mwr.gov.cn",
+      "{name} 专家 简介 site:cnki.net",
+      "{name} 论文 site:wanfangdata.com.cn",
+      "{name} 水利 论文",
+      "{name} 气象 研究",
+      "{name} 专家 简介",
+      "{name} 论文",
+      "{name} 学术 成果",
+      "{name} 公开 演讲",
+      "{name} 专访",
+      "{name} 从业 履历"
+    ],
+    "company": [
+      "{name} 取水 许可 site:cma.gov.cn",
+      "{name} 气象 服务 资质 site:mwr.gov.cn",
+      "{name} 水利 行业 报告 site:samr.gov.cn",
+      "{name} 行业 报告 site:cnki.net",
+      "{name} 取水 许可",
+      "{name} 气象 服务 资质",
+      "{name} 水利 行业 报告",
+      "{name} 行业 报告",
+      "{name} 政策 解读",
+      "{name} 公告",
+      "{name} 白皮书",
+      "{name} 行业 标准"
+    ]
+  },
+  "应急安全": {
+    "hint": "应急管理部/市场监管总局/安全论文",
+    "domains": [
+      {
+        "domain": "cnipa.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家知识产权局"
+      },
+      {
+        "domain": "mem.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "应急管理部"
+      },
+      {
+        "domain": "samr.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家市场监督管理总局"
+      },
+      {
+        "domain": "cnki.net",
+        "kind": "学术",
+        "authority": 0.8,
+        "weight": 0.7,
+        "desc": "中国知网（论文库）"
+      },
+      {
+        "domain": "wanfangdata.com.cn",
+        "kind": "学术",
+        "authority": 0.78,
+        "weight": 0.65,
+        "desc": "万方数据（论文库）"
+      }
+    ],
+    "person": [
+      "{name} 安全 生产 论文 site:mem.gov.cn",
+      "{name} 专家 简介 site:samr.gov.cn",
+      "{name} 从业 履历 site:cnki.net",
+      "{name} 论文 site:wanfangdata.com.cn",
+      "{name} 安全 生产 论文",
+      "{name} 专家 简介",
+      "{name} 从业 履历",
+      "{name} 论文",
+      "{name} 学术 成果",
+      "{name} 公开 演讲",
+      "{name} 专访",
+      "{name} 执业 资质"
+    ],
+    "company": [
+      "{name} 安全 生产 许可 site:cnipa.gov.cn",
+      "{name} 事故 通报 site:mem.gov.cn",
+      "{name} 应急 行业 报告 site:samr.gov.cn",
+      "{name} 行业 报告 site:cnki.net",
+      "{name} 安全 生产 许可",
+      "{name} 事故 通报",
+      "{name} 应急 行业 报告",
+      "{name} 行业 报告",
+      "{name} 政策 解读",
+      "{name} 公告",
+      "{name} 白皮书",
+      "{name} 行业 标准"
+    ]
+  },
+  "海洋海事": {
+    "hint": "自然资源部/海事局/海洋论文",
+    "domains": [
+      {
+        "domain": "mnr.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "自然资源部"
+      },
+      {
+        "domain": "samr.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家市场监督管理总局"
+      },
+      {
+        "domain": "msa.gov.cn",
+        "kind": "官方",
+        "authority": 0.93,
+        "weight": 0.95,
+        "desc": "中华人民共和国海事局"
+      },
+      {
+        "domain": "cnki.net",
+        "kind": "学术",
+        "authority": 0.8,
+        "weight": 0.7,
+        "desc": "中国知网（论文库）"
+      },
+      {
+        "domain": "wanfangdata.com.cn",
+        "kind": "学术",
+        "authority": 0.78,
+        "weight": 0.65,
+        "desc": "万方数据（论文库）"
+      }
+    ],
+    "person": [
+      "{name} 海洋 研究 site:mnr.gov.cn",
+      "{name} 专家 简介 site:msa.gov.cn",
+      "{name} 论文 site:cnki.net",
+      "{name} 论文 site:wanfangdata.com.cn",
+      "{name} 海洋 研究",
+      "{name} 专家 简介",
+      "{name} 论文",
+      "{name} 学术 成果",
+      "{name} 公开 演讲",
+      "{name} 专访",
+      "{name} 从业 履历",
+      "{name} 执业 资质"
+    ],
+    "company": [
+      "{name} 用海 许可 site:mnr.gov.cn",
+      "{name} 海事 公告 site:samr.gov.cn",
+      "{name} 海洋 行业 报告 site:msa.gov.cn",
+      "{name} 行业 报告 site:cnki.net",
+      "{name} 用海 许可",
+      "{name} 海事 公告",
+      "{name} 海洋 行业 报告",
+      "{name} 行业 报告",
+      "{name} 政策 解读",
+      "{name} 公告",
+      "{name} 白皮书",
+      "{name} 行业 标准"
+    ]
+  },
+  "航空航天船舶": {
+    "hint": "航天局/民航局/工信部/航空航天论文",
+    "domains": [
+      {
+        "domain": "caac.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "中国民用航空局"
+      },
+      {
+        "domain": "cnipa.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家知识产权局"
+      },
+      {
+        "domain": "cnsa.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家航天局"
+      },
+      {
+        "domain": "miit.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "工业和信息化部"
+      },
+      {
+        "domain": "cnki.net",
+        "kind": "学术",
+        "authority": 0.8,
+        "weight": 0.7,
+        "desc": "中国知网（论文库）"
+      },
+      {
+        "domain": "wanfangdata.com.cn",
+        "kind": "学术",
+        "authority": 0.78,
+        "weight": 0.65,
+        "desc": "万方数据（论文库）"
+      }
+    ],
+    "person": [
+      "{name} 航天 论文 site:caac.gov.cn",
+      "{name} 技术 成果 site:cnipa.gov.cn",
+      "{name} 专家 简介 site:cnsa.gov.cn",
+      "{name} 论文 site:miit.gov.cn",
+      "{name} 学术 成果 site:cnki.net",
+      "{name} 专家 简介 site:wanfangdata.com.cn",
+      "{name} 航天 论文",
+      "{name} 技术 成果",
+      "{name} 专家 简介",
+      "{name} 论文",
+      "{name} 学术 成果",
+      "{name} 公开 演讲"
+    ],
+    "company": [
+      "{name} 民航 许可 site:caac.gov.cn",
+      "{name} 船舶 检验 site:cnipa.gov.cn",
+      "{name} 航空航天 行业 报告 site:cnsa.gov.cn",
+      "{name} 行业 报告 site:miit.gov.cn",
+      "{name} 政策 解读 site:cnki.net",
+      "{name} 民航 许可",
+      "{name} 船舶 检验",
+      "{name} 航空航天 行业 报告",
+      "{name} 行业 报告",
+      "{name} 政策 解读",
+      "{name} 公告",
+      "{name} 白皮书"
+    ]
+  },
+  "生活服务": {
+    "hint": "商务部/市场监管总局/民政部/生活服务论文",
+    "domains": [
+      {
+        "domain": "cnipa.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家知识产权局"
+      },
+      {
+        "domain": "mca.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "民政部"
+      },
+      {
+        "domain": "mofcom.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "商务部"
+      },
+      {
+        "domain": "samr.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家市场监督管理总局"
+      },
+      {
+        "domain": "cnki.net",
+        "kind": "学术",
+        "authority": 0.8,
+        "weight": 0.7,
+        "desc": "中国知网（论文库）"
+      },
+      {
+        "domain": "wanfangdata.com.cn",
+        "kind": "学术",
+        "authority": 0.78,
+        "weight": 0.65,
+        "desc": "万方数据（论文库）"
+      }
+    ],
+    "person": [
+      "{name} 从业 履历 site:mca.gov.cn",
+      "{name} 技能 证书 site:mofcom.gov.cn",
+      "{name} 专家 简介 site:samr.gov.cn",
+      "{name} 论文 site:cnki.net",
+      "{name} 学术 成果 site:wanfangdata.com.cn",
+      "{name} 从业 履历",
+      "{name} 技能 证书",
+      "{name} 专家 简介",
+      "{name} 论文",
+      "{name} 学术 成果",
+      "{name} 公开 演讲",
+      "{name} 专访"
+    ],
+    "company": [
+      "{name} 经营 许可 site:cnipa.gov.cn",
+      "{name} 家政 服务 标准 site:mca.gov.cn",
+      "{name} 生活服务 行业 报告 site:mofcom.gov.cn",
+      "{name} 行业 报告 site:samr.gov.cn",
+      "{name} 政策 解读 site:cnki.net",
+      "{name} 经营 许可",
+      "{name} 家政 服务 标准",
+      "{name} 生活服务 行业 报告",
+      "{name} 行业 报告",
+      "{name} 政策 解读",
+      "{name} 公告",
+      "{name} 白皮书"
+    ]
+  },
+  "通用权威": {
+    "hint": "普遍适用的权威库定向（裁判文书/专利/商标/政府采购/信用中国），不参与行业识别",
+    "domains": [
+      {
+        "domain": "cnipa.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "国家知识产权局"
+      },
+      {
+        "domain": "creditchina.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "信用中国"
+      },
+      {
+        "domain": "wenshu.court.gov.cn",
+        "kind": "官方",
+        "authority": 0.95,
+        "weight": 1.0,
+        "desc": "中国裁判文书网"
+      },
+      {
+        "domain": "ccgp.gov.cn",
+        "kind": "官方",
+        "authority": 0.92,
+        "weight": 0.95,
+        "desc": "中国政府采购网"
+      },
+      {
+        "domain": "sbj.cnipa.gov.cn",
+        "kind": "官方",
+        "authority": 0.92,
+        "weight": 0.95,
+        "desc": "国家知识产权局商标局"
+      },
+      {
+        "domain": "cnki.net",
+        "kind": "学术",
+        "authority": 0.8,
+        "weight": 0.7,
+        "desc": "中国知网（论文库）"
+      }
+    ],
+    "person": [
+      "{name} 裁判 文书 site:wenshu.court.gov.cn",
+      "{name} 专利 发明人 site:cnipa.gov.cn",
+      "{name} 商标 注册 site:sbj.cnipa.gov.cn",
+      "{name} 中标 site:ccgp.gov.cn",
+      "{name} 论文 site:cnki.net"
+    ],
+    "company": [
+      "{name} 裁判 文书 site:wenshu.court.gov.cn",
+      "{name} 专利 site:cnipa.gov.cn",
+      "{name} 商标 site:sbj.cnipa.gov.cn",
+      "{name} 中标 site:ccgp.gov.cn",
+      "{name} site:creditchina.gov.cn"
+    ]
+  },
+  "其他": {
+    "hint": "无法判断行业时的通用学术与行业检索",
+    "person": [
+      "{name} 论文",
+      "{name} 学术 成果",
+      "{name} 专著",
+      "{name} 公开 演讲"
+    ],
+    "company": [
+      "{name} 官网 简介",
+      "{name} 行业 动态",
+      "{name} 白皮书 报告"
+    ]
+  }
+}
