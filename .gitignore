@@ -2,12 +2,15 @@
 __pycache__/
 *.py[cod]
 *.egg-info/
-dist/
+/dist/
 build/
 
 # 虚拟环境
 .venv/
 venv/
+
+# Node / Vue 前端依赖
+node_modules/
 
 # IDE
 .vscode/

@@ -132,6 +132,48 @@ pip install -r requirements.txt
 - **查人**：输入「人名 企业名」（如「马化腾 腾讯」）→ 搜索 → 查看消歧结果 → 逐项确认
   不确定项 → 选候选企业 → 确认查询
 
+## Web 前端（Vue 3，推荐）
+
+除了原有 Streamlit 入口，项目提供了一套现代化的 Vue 3 单页前端（深空极光视觉 + 玻璃拟态 + 霓虹渐变），
+复用 `core/` 全部能力，不改动检索链路：
+
+```powershell
+# 在项目根目录（需已安装 Python 依赖；前端已构建在 web-vue/dist/）
+python web_app.py                      # 默认 http://127.0.0.1:8600
+python web_app.py --port 9000          # 自定义端口
+```
+
+- 检索台：`http://127.0.0.1:8600/`
+- 代码流程全景：`http://127.0.0.1:8600/flow`（首页顶栏「流程」进入）
+
+界面亮点：
+
+- **分阶段引导**：首页检索入口 → 实体消歧确认（两张实体卡 + 置信度 + 百科词条）→ 候选企业选择 →
+  实时进度 → 报告阅读，顶部步骤条贯穿全程
+- **正常 / 深度双模式**：正常版展示阶段流水线 + 搜索关键词 chip + 实时日志；深度版展示
+  用时环形仪表、8 项实时统计（自动滚动计数）、当前动作、暂停 / 继续 / 停止控制
+- **报告阅读体验**：Markdown 渲染（marked + DOMPurify）、自动目录与滚动高亮、字数 / 阅读时长
+  元信息、复制全文、下载 Markdown、场景简报 Tab
+- **历史报告抽屉**：读取 `data/index.json`，一键回看 `data/final/*.md` 与 `data/briefs/*.md`
+- **在线配置**：右上角「配置」可填写 LLM Base URL / 模型 / API Key / 视觉模型，支持写回 `.env`；
+  未配置 Key 时提示并以 mock 模式运行
+- **细节交互**：示例关键词一键填充、Enter 提交、开关与分段控件、Toast 提示、鼠标聚光背景、
+  页面 / 阶段过渡动画、键盘可达性、响应式适配（桌面 / 移动端）
+- **代码流程全景页 `/flow`**：8 个阶段交互式流程探索器（代码入口 / 数据交接 / 关键机制 / AI 参与 /
+  失败降级）、正常版 vs 深度版对比、深度抓取引擎（流水线 / 合规五道墙 / 双账本）、分层代码地图
+  （点击模块看职责与关键函数）、17 个 AI 调用点与降级表、落盘产物与四条职责边界
+
+前端工程 `web-vue/`（Vue 3 + Vite + Vue Router 4）：
+
+- 开发：`cd web-vue && npm install && npm run dev` → `http://127.0.0.1:5174/`（`/api` 自动代理到 8600）
+- 重新构建：`cd web-vue && npm run build`（产物 `web-vue/dist/`，`server.py` 直接托管）
+- 技术栈：Vue 3（`<script setup>` + Composition API）+ Vue Router 4 + Vite + marked + DOMPurify
+- 结构：`views/ConsoleView.vue`（查询状态机编排）、`views/FlowView.vue`（流程全景）、
+  `components/console/*`（Hero / Confirm / Select / Running / Report 阶段组件）、`components/flow/*`、
+  `stores/`（ui / toast）、`composables/useStatus.js`、`data/flow.js`
+
+后端：`web/server.py`（FastAPI 接口 + Vue 构建产物托管）、`web/jobs.py`（正常 / 深度后台任务包装）。
+
 ## 文档指引
 
 | 文档 | 内容 |
